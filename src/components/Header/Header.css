@@ -1,0 +1,10 @@
+.header_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1170px;
+  height: 24px;
+  opacity: 1;
+  margin: 0 auto;
+  color: rgba(30, 14, 98, 1);
+}

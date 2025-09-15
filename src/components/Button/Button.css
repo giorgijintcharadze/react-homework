@@ -1,0 +1,21 @@
+.loginbtn {
+  width: 200px;
+  height: 41px;
+  opacity: 1;
+  border-radius: 100px;
+  background-color: rgba(0, 122, 255, 1);
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.logoutbtn {
+  width: 200px;
+  height: 41px;
+  opacity: 1;
+  border-radius: 100px;
+  background-color: rgba(0, 199, 190, 1);
+  border: none;
+  cursor: pointer;
+  color: white;
+}

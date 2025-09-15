@@ -1,0 +1,7 @@
+.navigationBar ul {
+  display: flex;
+  list-style-type: none;
+  gap: 47px;
+  cursor: pointer;
+  color: rgba(21, 20, 57, 0.4);
+}

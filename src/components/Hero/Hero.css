@@ -1,0 +1,29 @@
+.herosection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0 auto;
+  text-align: center;
+  width: 714px;
+  opacity: 1;
+  margin-top: 96px;
+}
+
+.herosection h2 {
+  font-size: 58px;
+  color: rgba(30, 14, 98, 1);
+}
+
+.herosection p {
+  font-size: 22px;
+  color: rgba(21, 20, 57, 0.4);
+  width: 500px;
+  margin-top: 32px;
+}
+
+.buttonBox {
+  margin-top: 96px;
+  display: flex;
+  gap: 336px;
+}

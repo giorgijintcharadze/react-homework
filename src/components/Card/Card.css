@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  height: 200vh;
+}
+
+.cards-container {
+  display: flex;
+  border-radius: 6px;
+  text-align: center;
+  margin-top: 112px;
+  margin-left: 187px;
+  margin-right: 185px;
+}
+
+.card {
+  padding: 20px;
+  color: rgba(21, 20, 57, 0.4);
+  font-size: 18px;
+  line-height: 1.5;
+  width: 228px;
+  height: 112px;
+  opacity: 1;
+  margin: 0 auto;
+}
+
+.Verticalline {
+  display: flex;
+  width: 2px;
+  height: 109px;
+  opacity: 1;
+  border-width: 2px;
+  background-color: rgba(235, 234, 237, 1);
+}
